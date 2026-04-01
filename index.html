@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FocusForge</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-white flex flex-col items-center justify-center h-screen">
+
+  <h1 class="text-3xl font-bold mb-4">🔥 FocusForge</h1>
+
+  <div class="text-6xl mb-6" id="timer">25:00</div>
+
+ 
+  <input id="taskInput" type="text" placeholder="Enter Task..."
+    class="px-4 py-2 text-black rounded mb-4"/>
+
+ 
+  <div class="space-x-4">
+    <button onclick="startTimer()" class="bg-green-500 px-4 py-2 rounded">Start</button>
+    <button onclick="pauseTimer()" class="bg-yellow-500 px-4 py-2 rounded">Pause</button>
+    <button onclick="resetTimer()" class="bg-red-500 px-4 py-2 rounded">Reset</button>
+  </div>
+
+ 
+  <div class="mt-8 text-center">
+    <p>🔥 Streak: <span id="streak">0</span> days</p>
+    <p>📊 Productivity Score: <span id="score">0</span></p>
+  </div>
+
+  <div class="mt-6 w-80">
+    <h2 class="text-xl mb-2">History</h2>
+    <ul id="history" class="text-sm"></ul>
+  </div>
+
+  <script src="server.js"></script>
+</body>
+</html>
